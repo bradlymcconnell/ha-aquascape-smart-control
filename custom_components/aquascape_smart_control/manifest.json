@@ -1,6 +1,7 @@
 {
   "domain": "aquascape_smart_control",
   "name": "Aquascape Smart Control",
+  "categories": ["garden_plants"],
   "codeowners": ["@bradlymcconnell"],
   "config_flow": true,
   "documentation": "https://github.com/bradlymcconnell/ha-aquascape-smart-control",
